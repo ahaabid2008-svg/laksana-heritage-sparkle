@@ -1,4 +1,4 @@
-import laksanaStorefront from "@/assets/laksana-storefront.jpeg";
+import laksanaStorefront from "@/assets/shop-facade.jpg";
 
 const HeritageSection = () => {
   return (
@@ -62,3 +62,4 @@ const HeritageSection = () => {
 };
 
 export default HeritageSection;
+
